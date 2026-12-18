@@ -7,10 +7,6 @@ from pathlib import Path
 # 로그 디렉토리
 LOG_DIR = Path("logs")
 
-# Kafka 설정
-KAFKA_BOOTSTRAP_SERVERS = os.getenv("KAFKA_BOOTSTRAP_SERVERS", "kafka:9092")
-KAFKA_ENABLED = os.getenv("KAFKA_ENABLED", "true").lower() != "false"
-
 # Gemini API 설정
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")

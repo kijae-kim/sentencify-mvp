@@ -48,7 +48,7 @@ else
     echo "⏩ Skipping Data Initialization (Set RUN_INIT=true to run)"
 fi
 
-# 인자가 있으면(예: python -m app.consumer) 그 명령어를 실행
+# 인자가 있으면(예: python -m app.etl_worker) 그 명령어를 실행
 if [ "$#" -gt 0 ]; then
     echo "🚀 Executing command: $@"
     exec "$@"
