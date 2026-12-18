@@ -22,6 +22,8 @@ Bookend 문장교정 서비스에 개인화 추천을 붙인 팀 프로젝트 (2
 * 제공된 `data` 폴더를 프로젝트 루트 디렉토리(sentencify-mvp/)에 위치시켜 주세요.
 
 ### 3. Run Application
+API 키는 `.env.example`을 `.env`로 복사해 넣거나, 실행 스크립트가 물어볼 때 입력하세요. 실제 키를 코드나 README에 적어 커밋하지 마세요.
+
 OS 환경에 맞는 스크립트를 실행해 주세요.
 
 * **Windows** (약 10분 소요)

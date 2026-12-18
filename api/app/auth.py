@@ -1,4 +1,5 @@
 import os
+import secrets
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Optional
 
@@ -12,7 +13,9 @@ from pymongo import MongoClient
 MONGO_URI = os.getenv("MONGO_URI", "mongodb://mongo:27017")
 MONGO_DB_NAME = os.getenv("MONGO_DB_NAME", "sentencify")
 
-SECRET_KEY = os.getenv("SECRET_KEY", "sentencify-dev-secret-key")
+# 환경변수가 없으면 실행마다 임시 키를 만든다 (재시작 시 기존 토큰 무효).
+# 고정 키가 필요하면 .env에 SECRET_KEY를 넣을 것. 코드에 키를 적지 않는다.
+SECRET_KEY = os.getenv("SECRET_KEY") or secrets.token_urlsafe(32)
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_HOURS = int(os.getenv("ACCESS_TOKEN_EXPIRE_HOURS", "24"))
 
